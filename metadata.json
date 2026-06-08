@@ -1,0 +1,8 @@
+{
+  "name": "快捷服务下单流程生成器",
+  "description": "作为快捷服务产品经理，该工具能够根据导入或输入的XMind思维导图服务流程，结合严苛的APP设计规范，自动生成并高保真模拟手机端的全流程下单界面、提示弹窗、进度状态以及审核页面。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
